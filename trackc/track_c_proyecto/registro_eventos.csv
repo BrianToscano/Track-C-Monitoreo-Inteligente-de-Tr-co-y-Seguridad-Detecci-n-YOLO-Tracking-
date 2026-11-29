@@ -1,0 +1,17 @@
+fecha_hora,tipo,id,detalle
+2026-11-28 21:52:13,ALERTA: Zona restringida,9,truck
+2026-11-28 21:52:16,ALERTA: Zona restringida,12,person
+2026-11-28 21:52:28,ALERTA: Zona restringida,20,truck
+2026-11-28 21:52:36,ALERTA: Zona restringida,25,person
+2026-11-28 21:52:52,ALERTA: Zona restringida,30,person
+2026-11-28 21:52:53,ALERTA: Exceso de velocidad,25,13.1 km/h
+2026-11-28 21:52:57,ALERTA: Zona restringida,36,person
+2026-11-28 21:52:58,ALERTA: Zona restringida,37,person
+2026-11-28 21:53:01,ALERTA: Zona restringida,37,person
+2026-11-28 21:53:04,ALERTA: Zona restringida,37,person
+2026-11-28 21:53:06,ALERTA: Exceso de velocidad,37,10.9 km/h
+2026-11-28 21:53:07,ALERTA: Zona restringida,37,person
+2026-11-28 21:53:32,ALERTA: Zona restringida,40,person
+2026-11-28 21:53:34,ALERTA: Exceso de velocidad,41,31.2 km/h
+2026-11-28 21:53:34,ALERTA: Zona restringida,41,person
+2026-11-28 21:53:37,ALERTA: Zona restringida,41,person
